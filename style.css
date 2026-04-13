@@ -1,0 +1,5 @@
+@keyframes shimmerWave {
+    0%   { transform: translateX(-40%); }
+      100% { transform: translateX(40%); }
+      }
+}
